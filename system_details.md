@@ -16,16 +16,18 @@ http://rbs.ta36.com/?p=20398
 http://mono-wireless.com/jp/tech/Hardware_guide/Batt_n_Cap.html
 
 TWE-Lite製品解説のページ　
-http://mono-wireless.com/jp/products/overview/lowpower.html　
-によるとセンサー類を接続せずに、単に30秒に一度電波を送出する設定で CR2032 は10年以上持つとされている。これは話半分に受け取るとして、今回のシステムではセンサー ADT7410 を one-shot モード　
-http://www.analog.com/media/en/technical-documentation/data-sheets/ADT7410.pdf　
+http://mono-wireless.com/jp/products/overview/lowpower.html
+によるとセンサー類を接続せずに、単に30秒に一度電波を送出する設定で CR2032 は10年以上持つとされている。
+これは極端な話として今回のシステムではセンサー ADT7410 を one-shot モード　
+http://www.analog.com/media/en/technical-documentation/data-sheets/ADT7410.pdf
 で制御して出来るだけ省電力で運用することを目指す。一応期待では電池は数年ぐらい持つものと思っている。
 
 ### 子機ソフトウェア
 * ファームウェア
 
-TWE-Lite ウェブサイトに載っている無線タグアプリをほぼそのまま使う。ADT7410 I2C の制御で one-shot モードで動かせてないところがあったのと、30秒に一回スリープから復帰して温度を計測してデータを送出するさいに LED を一瞬光らせたかったので、そこの箇所を少しだけ修正した。
+TWE-Lite ウェブサイトに載っている無線タグアプリのデバイス用をほぼそのまま使う。
 http://mono-wireless.com/jp/products/TWE-APPS/Samp_monitor/mode_ADT7410.html
+ADT7410 I2C の制御で one-shot モードで動かせてないところがあったのと、30秒に一回スリープから復帰して温度を計測してデータを送出するさいに LED を一瞬光らせたかったので、そこの箇所を少しだけ修正した。
 
 ## TWE-Lite router 中継機
 
