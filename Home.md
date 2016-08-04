@@ -30,5 +30,9 @@ TWE-Lite は正確にはZigBeeではない（らしい）。ZigBee 規格と同�
 
 ![system architecture](wiki/images/system_architecture.png)
 
+* Host pc: 常時稼働のPC. 低消費電力・入手・プログラミングの容易さなどを考慮して RaspberryPi を使用
+* Twe-lite parent: 無線親機。Host PC とは USB（シリアル） で接続する。常時起動。後述の中継器、子機から無線で情報を得て Host PC へ流す
+* Twe-lite router: 無線中継器。常時起動して、子機からのパケットを受け無線親機へ流す。
+* Twe-lite sensor: 無線子機。温度センサーを搭載。30秒に一回スリープから起動して、中継機もしくは親機へパケットを投げる（どちらに投げるのかは特に気にしない） 
 
 
