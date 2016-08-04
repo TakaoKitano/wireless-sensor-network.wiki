@@ -33,3 +33,5 @@ https://github.com/TakaoKitano/wireless-sensor-network/blob/master/TempMonitor/E
 ## TWE-Lite router 中継機
 
 ## TWE-Lite parent 親機
+
+## Host PC
