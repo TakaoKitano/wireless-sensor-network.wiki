@@ -28,8 +28,7 @@ TWE-Lite は正確にはZigBeeではない（らしい）。ZigBee 規格と同�
 
 システム全体の構成は次のようになる
 
-
-
+![system architecture](images/system_architecture.png)
 
 
 
