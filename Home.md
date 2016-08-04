@@ -38,4 +38,4 @@ TWE-Lite は正確にはZigBeeではない（らしい）。ZigBee 規格と同�
 完成したシステムにより記録されている温度データの表示（2016年5月15日以降）
 http://183.181.164.122/temperature/
 
-[[system_details]]
+システムの詳しい内容はこちらへ[[system_details]]
