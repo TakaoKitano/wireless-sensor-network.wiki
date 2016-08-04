@@ -26,6 +26,8 @@ https://m2x.att.com/devices/3f8632e0e3e83a397b1f8550d6ada504
 
 TWE-Lite は正確にはZigBeeではない（らしい）。ZigBee 規格と同じ 2.4GHz のIEEE802.15.4 を使っているが、ZigBeeとしてのプロトコルは使っていない（らしい）。 秋月の通販での価格がTWE-Lite のほうがXBee ZB よりも安いのと、XBee の端子のピッチが一般的なユニバーサル基盤の標準のピッチと違ってて変換が必要とか意味わかんなかったので、TWE-Lite を採用することに決定。
 
+https://docs.google.com/presentation/d/1J2Y4DIkV3DKGDM58psBVidoLxbuEfRO4Q3o9plS7vcI/edit?usp=sharing
+
 
 
 
