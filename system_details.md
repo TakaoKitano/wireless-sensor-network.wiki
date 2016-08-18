@@ -22,6 +22,9 @@ http://mono-wireless.com/jp/products/overview/lowpower.html
 http://www.analog.com/media/en/technical-documentation/data-sheets/ADT7410.pdf
 で制御して出来るだけ省電力で運用することを目指す。一応期待では電池は数年ぐらい持つものと思っている。
 
+![sensor](images/sensor.jpg)
+![sensor](images/sensor02.jpg)
+
 ### 子機ソフトウェア
 * ファームウェア
 
