@@ -29,7 +29,7 @@ http://www.analog.com/media/en/technical-documentation/data-sheets/ADT7410.pdf
 * ファームウェア
 
 TWE-Lite ウェブサイトに載っている無線タグアプリのデバイス用をほぼそのまま使う。
-http://mono-wireless.com/jp/products/TWE-APPS/Samp_monitor/mode_ADT7410.html
+https://mono-wireless.com/jp/products/TWE-APPS/App_Tag/I2C.html
 ADT7410 I2C の制御で one-shot モードで動かせてないところがあったのと、30秒に一回スリープから復帰して温度を計測してデータを送出するさいに LED を一瞬光らせたかったので、そこの箇所を少しだけ修正した.
 https://github.com/TakaoKitano/wireless-sensor-network/blob/master/TempMonitor/EndDevice_Input/Source/ProcessEv_ADT7410.c
 
